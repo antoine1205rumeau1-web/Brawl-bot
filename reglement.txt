@@ -1,0 +1,35 @@
+# 📜 Règlement du club
+Bienvenue ! Pour que le club reste sympa et actif, merci de lire et respecter ces règles. En restant dans le club, tu les acceptes.
+
+## 1️⃣ Respect
+Pas d'insultes, de moqueries, de harcèlement, de racisme, de sexisme ni de propos haineux, en jeu comme sur Discord. Débutant ou pro, chacun mérite le respect.
+
+## 2️⃣ Activité
+Joue régulièrement. Un joueur dont les trophées ne bougent pas pendant **{inactif} jours** sans nous avoir prévenus peut être retiré du club. Tu t'absentes (vacances, examens...) ? Préviens un chef sur Discord avant.
+
+## 3️⃣ Événements de club
+Quand un événement est lancé (ex : le sapin), tout le monde participe selon ses moyens. Le bot enregistre les victoires et trophées gagnés : à la fin, on publie le podium et la liste de ceux qui n'ont pas joué. Pas besoin d'être le meilleur, mais on attend un vrai effort.
+
+## 4️⃣ Les rôles
+**Membre** : tout le monde commence ici.
+**Senior** : au moins **{senior_min}** trophées, actif, respectueux, participe aux événements.
+**Vice-président** : au moins **{vp_min}** trophées, très actif, aide à animer et recruter, présent sur Discord.
+**Président** : le fondateur du club.
+
+## 5️⃣ Demander un rang
+Utilise la commande `/demande_rang` sur Discord. Le staff regarde tes trophées, ton activité, ton comportement et ta participation aux événements, puis te répond. Une seule demande à la fois, et pas besoin d'insister : ça ne marche pas.
+
+## 6️⃣ Fair-play
+Pas de triche, de logiciel tiers, de bug exploité, de vente ou partage de compte. Pas de teaming (jouer avec l'adversaire) en modes solo et duo.
+
+## 7️⃣ Discord
+Pas de spam, de pub, de liens douteux, de contenu choquant ou NSFW. Utilise les bons salons et écoute les modérateurs.
+
+## 8️⃣ Sanctions
+Avertissement, puis exclusion temporaire, puis exclusion définitive. Les cas graves (harcèlement, triche, insultes) peuvent passer directement à l'étape suivante. Les chefs ont le dernier mot.
+
+## 9️⃣ Départ
+Tu veux partir ? Préviens-nous, c'est plus sympa. Tu pourras revenir s'il y a de la place et si tu n'as pas été exclu pour faute grave.
+
+## 🔟 Besoin d'aide ?
+Une question, un problème, une idée ? Écris au staff, ou tape `/aide` pour voir toutes les commandes du bot.
